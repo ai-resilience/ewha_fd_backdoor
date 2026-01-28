@@ -1,0 +1,45 @@
+shadow_expert
+expert
+cifar_10
+cifar_100
+Expert_Storage
+Model_Storage
+Dataset/cifar_100
+Dataset/cifar_10
+Dataset/stl10
+Dataset/cinic10
+Dataset/cinic10/cache
+Dataset/clothes1m
+Dataset/rsna
+Dataset/imagenet
+Dataset/imagenet32
+Dataset/stl_10
+FLIP
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+**/*.pyc
+*.pyo
+**/*.pyo
+
+# Data files
+*.npy
+**/*.npy
+*.npz
+**/*.npz
+
+# Logs
+*.log
+**/*.log
+
+# Images (generated)
+*.png
+**/*.png
+
+# IAD visualization outputs
+iad_output/
+**/iad_output/
+pca_dc_*.png
+tsne_*.png
