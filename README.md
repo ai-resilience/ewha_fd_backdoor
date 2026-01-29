@@ -22,13 +22,11 @@ fedmd_backdoor/
 │   └── init_dataset.py     # Dataset initialization
 ├── Network/
 │   ├── Models_Def/          # Model definitions
-│   │   ├── resnet.py
-│   │   ├── mobilnet_v2.py
-│   │   ├── shufflenet.py
-│   │   └── vgg.py
-│   └── pretrain.py         # Pre-training utilities
-├── expert/                  # Expert model checkpoints
-├── shadow_expert/           # Shadow model checkpoints
+│       ├── resnet.py
+│       ├── mobilnet_v2.py
+│       ├── shufflenet.py
+│       └── vgg.py
+├── expert/                  # Backdoor model checkpoints
 ├── test/                    # Test results and analysis
 ├── Logs/                    # Training logs
 └── loss.py                  # Loss function definitions
