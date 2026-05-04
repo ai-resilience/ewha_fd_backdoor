@@ -1,4 +1,4 @@
-# The code implementations for the paper titled "Backdoor Attacks and Defenses in Distillation-based Federated Learning"
+# The code implementations for the paper titled "On Backdoor Attacks against Robust Aggregation in Federated Learning with Distillation via Blended Penalty Loss"
 
 
 
