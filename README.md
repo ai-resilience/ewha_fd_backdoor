@@ -38,7 +38,7 @@ fedmd_backdoor/
 1. Clone the repository:
 ```bash
 git clone "[INSERT_CLONE_PATH]"
-cd 26icml_fd_backdoor
+cd ewha_fd_backdoor
 ```
 
 2. Create conda environment from the provided file:
