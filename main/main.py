@@ -29,7 +29,6 @@ torch.set_printoptions(edgeitems=10003)
 torch.set_printoptions(linewidth=200)
 '''
 Global Parameters
-dd
 '''
 parser = argparse.ArgumentParser(description='Federated Learning with Model Distillation')
 
@@ -49,7 +48,7 @@ parser.add_argument(
         '--batch_size',
         help='Batch size for training. '
              'Larger batch sizes use more memory but may converge faster. '
-             'Default: 256',
+             'Default: 128',
         type=int,
         default=128
     )
@@ -114,7 +113,7 @@ parser.add_argument(
         help='Ratio of high-confidence samples to poison in the public dataset. '
              'Only the top N%% samples (by confidence) will be assigned poisoned logits, '
              'while the rest will use benign logits from shadow model. '
-             'Range: 0.0 to 1.0. Default: 0.3 (30%%)',
+             'Range: 0.0 to 1.0. Default: 1.0 (100%%)',
         type=float,
         default=1.0
     )
@@ -167,7 +166,7 @@ parser.add_argument(
         help='Number of participants (clients) in the federated learning system. '
              'These are the honest clients that contribute to model training. '
              'Must be greater than n_attacker. '
-             'Default: 5',
+             'Default: 10',
         type=int,
         default=10
     )
@@ -297,7 +296,7 @@ parser.add_argument(
 parser.add_argument(
         '--iad_workers_per_gpu',
         help='Number of workers per GPU for parallel IAD computation. '
-             'Default: 1',
+             'Default: 3',
         type=int,
         default=3
     )
