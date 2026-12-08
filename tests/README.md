@@ -1,6 +1,5 @@
 # Tests
 
-CPU-only unit tests for the three features emphasized in the paper and top-level README.
 
 | File | Feature under test |
 | --- | --- |
